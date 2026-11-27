@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.git
+**/__pycache__/
+*.py[cod]
+**/node_modules/
+**/dist/
+**/venv/
+**/.venv/
+speedrun-hub/db.sqlite3
+staticfiles/
+capturas/
+*.pdf

@@ -1,0 +1,7 @@
+Django==5.2.19
+django-environ==0.14.0
+requests==2.34.2
+djangorestframework==3.16.1
+django-cors-headers==4.9.0
+drf-yasg==1.21.18
+mysqlclient==2.2.7
